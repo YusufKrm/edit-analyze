@@ -1,0 +1,13 @@
+analiz/
+videolar/
+kaynak/
+edit/cache/
+edit/sheets/
+*.mp4
+*.wav
+manifest.csv
+referanslar.csv
+ozet.md
+ozet.json
+.venv/
+__pycache__/
